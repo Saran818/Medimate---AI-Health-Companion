@@ -1,0 +1,27 @@
+# Auto-generated
+__pycache__/
+*.pyc
+logs/
+
+# Large folders
+bertV2/
+meddialogue/
+meddialogue.zip
+
+# Large model weights - download separately from HuggingFace
+*.bin
+*.pt
+*.pth
+
+# Dataset and output files
+*.csv
+
+# Firebase private keys - NEVER SHARE
+medimate-efe27-*.json
+context-extraction-*.json
+*adminsdk*.json
+*firebase*.json
+
+# Other
+0.26.0
+medimate_grade_report_*.txt

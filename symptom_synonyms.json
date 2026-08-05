@@ -1,0 +1,401 @@
+{
+  "headache": {
+    "synonyms": [
+      "head pain", "head ache", "migraine", "head hurts", "cranial pain",
+      "cephalgia", "head throbbing", "painful head", "head aching",
+      "tension headache", "cluster headache", "splitting headache",
+      "pounding head", "aching head", "head pressure", "temple pain"
+    ],
+    "variations": ["headaches", "head-ache", "head-pain"],
+    "patterns": ["head hurts", "head pain", "painful head", "head aching", "temple hurts"]
+  },
+  "fever": {
+    "synonyms": [
+      "temperature", "high temp", "pyrexia", "febrile", "hot", "burning up",
+      "elevated temperature", "high fever", "raised temperature", "feverish",
+      "body heat", "running a temperature", "warm", "overheating"
+    ],
+    "variations": ["fevers", "feverish", "fevered", "febrile"],
+    "patterns": ["temperature is high", "feeling hot", "burning up"]
+  },
+  "cough": {
+    "synonyms": [
+      "coughing", "hacking", "throat clearing", "tussis", "persistent cough",
+      "dry cough", "wet cough", "productive cough", "barking cough",
+      "whooping cough", "chesty cough", "tickly cough", "coughing fit"
+    ],
+    "variations": ["coughs", "coughing", "coughed"],
+    "patterns": ["can't stop coughing", "coughing a lot", "keep coughing"]
+  },
+  "cold": {
+    "synonyms": [
+      "common cold", "rhinitis", "stuffy nose", "blocked nose", "runny nose",
+      "nasal congestion", "head cold", "chest cold", "cold symptoms",
+      "upper respiratory infection", "URI", "rhinovirus", "sniffles", "stuffed up"
+    ],
+    "variations": ["colds", "coldness"],
+    "patterns": ["feeling cold", "caught a cold", "have a cold"]
+  },
+  "nausea": {
+    "synonyms": [
+      "feeling sick", "queasy", "sick feeling", "upset stomach", "want to vomit",
+      "nauseous", "queasiness", "sick to stomach", "feeling unwell",
+      "stomach upset", "unsettled stomach", "motion sickness", "morning sickness",
+      "nauseated", "feel like throwing up", "about to vomit"
+    ],
+    "variations": ["nauseous", "nauseated", "nauseating"],
+    "patterns": ["feeling sick", "feel sick", "stomach feels bad", "want to throw up"]
+  },
+  "vomiting": {
+    "synonyms": [
+      "throwing up", "puking", "emesis", "being sick", "regurgitation",
+      "retching", "upchucking", "heaving", "vomited", "sick", "throw up",
+      "expelled stomach contents", "purging", "projectile vomiting"
+    ],
+    "variations": ["vomit", "vomited", "vomits"],
+    "patterns": ["throwing up", "threw up", "can't keep food down"]
+  },
+  "diarrhea": {
+    "synonyms": [
+      "loose stools", "runny stomach", "frequent bowel", "upset stomach",
+      "loose bowel movements", "watery stool", "liquid stool", "gastroenteritis",
+      "stomach bug", "travelers diarrhea", "loose motions", "runs",
+      "frequent bathroom trips", "bowel urgency"
+    ],
+    "variations": ["diarrhoea", "diarrheal"],
+    "patterns": ["stomach running", "loose bowels", "can't control bowels"]
+  },
+  "stomach ache": {
+    "synonyms": [
+      "stomach pain", "belly ache", "tummy ache", "abdominal pain", "gut pain",
+      "stomach cramps", "belly pain", "tummy pain", "gastric pain",
+      "epigastric pain", "upper abdominal pain", "lower abdominal pain",
+      "stomach discomfort", "cramping", "sharp stomach pain", "dull ache"
+    ],
+    "variations": ["stomachache", "stomach-ache", "tummy-ache"],
+    "patterns": ["stomach hurts", "belly hurts", "tummy hurts", "gut pain", "abdominal discomfort"]
+  },
+  "back pain": {
+    "synonyms": [
+      "backache", "spinal pain", "lower back pain", "upper back pain",
+      "back ache", "lumbar pain", "thoracic pain", "back discomfort",
+      "sore back", "stiff back", "back strain", "herniated disc pain",
+      "sciatica", "chronic back pain", "acute back pain"
+    ],
+    "variations": ["backache", "back-pain", "backpain"],
+    "patterns": ["back hurts", "painful back", "aching back", "stiff back", "can't move back"]
+  },
+  "chest pain": {
+    "synonyms": [
+      "chest discomfort", "heart pain", "thoracic pain", "cardiac pain",
+      "angina", "chest tightness", "chest pressure", "sternum pain",
+      "rib pain", "pectoral pain", "chest heaviness", "sharp chest pain",
+      "dull chest ache", "squeezing sensation"
+    ],
+    "variations": ["chestpain", "chest-pain"],
+    "patterns": ["chest hurts", "heart area pain", "tight chest", "chest feels heavy"]
+  },
+  "shortness of breath": {
+    "synonyms": [
+      "breathless", "dyspnea", "difficulty breathing", "can't breathe",
+      "breathing difficulty", "respiratory distress", "labored breathing",
+      "gasping", "wheezing", "air hunger", "suffocating feeling",
+      "out of breath", "winded", "breathlessness", "respiratory difficulty"
+    ],
+    "variations": ["breathlessness", "dyspneic"],
+    "patterns": ["can't catch breath", "hard to breathe", "trouble breathing", "gasping for air"]
+  },
+  "fatigue": {
+    "synonyms": [
+      "tiredness", "exhaustion", "tired", "weakness", "lethargy", "no energy",
+      "weariness", "lack of energy", "feeling drained", "worn out",
+      "depleted", "fatigued", "run down", "low energy", "sluggish",
+      "enervation", "lassitude", "malaise", "chronic fatigue"
+    ],
+    "variations": ["fatigued", "fatiguing", "fatiguedness"],
+    "patterns": ["feel tired", "no energy", "constantly tired", "always exhausted"]
+  },
+  "dizziness": {
+    "synonyms": [
+      "dizzy", "vertigo", "lightheaded", "spinning sensation", "unsteady",
+      "giddiness", "wooziness", "faint feeling", "balance problems",
+      "room spinning", "disoriented", "unbalanced", "loss of balance",
+      "feeling faint", "pre-syncope", "near fainting"
+    ],
+    "variations": ["dizzy", "dizzier"],
+    "patterns": ["feel dizzy", "room spinning", "losing balance", "feeling faint"]
+  },
+  "sore throat": {
+    "synonyms": [
+      "throat pain", "pharyngitis", "painful throat", "throat hurts",
+      "scratchy throat", "raw throat", "inflamed throat", "throat irritation",
+      "tonsillitis", "strep throat", "throat infection", "swollen throat",
+      "difficulty swallowing", "painful swallowing", "throat discomfort"
+    ],
+    "variations": ["sorethroat", "sore-throat"],
+    "patterns": ["throat hurts", "painful throat", "throat pain", "hard to swallow", "scratchy feeling"]
+  },
+  "runny nose": {
+    "synonyms": [
+      "running nose", "nasal discharge", "rhinorrhea", "drippy nose",
+      "nasal drip", "leaky nose", "nose running", "watery nose",
+      "postnasal drip", "nasal secretions", "stuffy runny nose",
+      "clear discharge", "mucus discharge", "congested runny nose"
+    ],
+    "variations": ["running-nose", "runny-nose"],
+    "patterns": ["nose running", "drippy nose", "nasal drip", "nose won't stop running"]
+  },
+  "body ache": {
+    "synonyms": [
+      "body pain", "myalgia", "muscle aches", "aching all over",
+      "full body pain", "generalized pain", "whole body hurts",
+      "muscle soreness", "body soreness", "aching body", "tender muscles",
+      "painful muscles", "flu-like aches", "systemic pain"
+    ],
+    "variations": ["bodyache", "body-ache", "bodyaches"],
+    "patterns": ["whole body hurts", "aching all over", "everything hurts", "body feels sore"]
+  },
+  "muscle pain": {
+    "synonyms": [
+      "muscle ache", "myalgia", "sore muscles", "muscular pain",
+      "muscle soreness", "muscle cramps", "muscle strain", "muscle spasms",
+      "muscle tenderness", "pulled muscle", "muscle tear", "cramping",
+      "charlie horse", "muscle stiffness", "tight muscles"
+    ],
+    "variations": ["musclepain", "muscle-pain"],
+    "patterns": ["muscles hurt", "sore muscles", "muscle cramp", "tight muscles"]
+  },
+  "joint pain": {
+    "synonyms": [
+      "arthralgia", "joint ache", "painful joints", "joint discomfort",
+      "arthritis pain", "joint stiffness", "swollen joints", "inflamed joints",
+      "joint inflammation", "joint swelling", "stiff joints", "creaking joints",
+      "joint tenderness", "aching joints", "knee pain", "elbow pain"
+    ],
+    "variations": ["jointpain", "joint-pain"],
+    "patterns": ["joints hurt", "joint ache", "stiff joints", "swollen joint"]
+  },
+  "rash": {
+    "synonyms": [
+      "skin rash", "skin eruption", "skin bumps", "skin irritation",
+      "dermatitis", "hives", "urticaria", "skin lesions", "red spots",
+      "itchy rash", "redness", "skin inflammation", "eczema", "allergic rash",
+      "contact dermatitis", "skin outbreak", "pimples", "blisters"
+    ],
+    "variations": ["rashes", "rashy"],
+    "patterns": ["red spots", "skin breaking out", "bumps on skin", "red patches"]
+  },
+  "itching": {
+    "synonyms": [
+      "itchy", "pruritus", "scratching", "itch", "itchiness",
+      "skin itch", "irritation", "crawling sensation", "prickly feeling",
+      "tingling", "burning itch", "persistent itch", "unbearable itch",
+      "need to scratch", "itchy skin", "allergic itch"
+    ],
+    "variations": ["itchy", "itches", "itched"],
+    "patterns": ["skin itches", "need to scratch", "itching all over", "can't stop itching"]
+  },
+  "swelling": {
+    "synonyms": [
+      "swollen", "edema", "puffiness", "inflammation", "bloating",
+      "distension", "enlargement", "tumefaction", "fluid retention",
+      "puffy", "swollen up", "bloated", "inflamed", "expanded",
+      "water retention", "lymphedema", "angioedema"
+    ],
+    "variations": ["swollen", "swelled", "swells"],
+    "patterns": ["swollen area", "puffy", "bloated feeling", "retaining fluid"]
+  },
+  "constipation": {
+    "synonyms": [
+      "difficulty passing stool", "hard stools", "infrequent bowel movements",
+      "blocked bowels", "sluggish bowels", "irregularity", "obstipation",
+      "difficult bowel movement", "straining", "incomplete evacuation",
+      "backed up", "can't go", "bowel obstruction", "chronic constipation"
+    ],
+    "variations": ["constipated", "constipating"],
+    "patterns": ["can't go", "hard to pass stool", "blocked up", "haven't gone in days"]
+  },
+  "abdominal pain": {
+    "synonyms": [
+      "belly pain", "stomach pain", "tummy pain", "abdomen hurts",
+      "gastric pain", "intestinal pain", "gut pain", "cramping",
+      "abdominal cramps", "sharp abdominal pain", "dull ache",
+      "epigastric pain", "hypogastric pain", "periumbilical pain",
+      "lower abdomen pain", "upper abdomen pain"
+    ],
+    "variations": ["abdominal-pain", "abd pain"],
+    "patterns": ["abdomen hurts", "belly pain", "stomach cramping", "sharp pain in stomach"]
+  },
+  "insomnia": {
+    "synonyms": [
+      "sleeplessness", "can't sleep", "inability to sleep", "sleep difficulty",
+      "trouble sleeping", "sleep disorder", "wakefulness", "restlessness",
+      "poor sleep", "difficulty falling asleep", "difficulty staying asleep",
+      "early morning awakening", "chronic insomnia", "acute insomnia"
+    ],
+    "variations": ["insomniac", "sleepless"],
+    "patterns": ["can't sleep", "trouble sleeping", "lying awake", "can't fall asleep"]
+  },
+  "anxiety": {
+    "synonyms": [
+      "nervousness", "worry", "panic", "fear", "apprehension",
+      "uneasiness", "tension", "stress", "anxiousness", "panic attack",
+      "racing thoughts", "restlessness", "agitation", "feeling on edge",
+      "overwhelmed", "nervous breakdown", "panic disorder", "GAD"
+    ],
+    "variations": ["anxious", "anxiousness"],
+    "patterns": ["feeling anxious", "constantly worrying", "panic feeling", "on edge"]
+  },
+  "depression": {
+    "synonyms": [
+      "sadness", "low mood", "melancholy", "hopelessness", "despair",
+      "feeling down", "blue", "unhappy", "depressed mood", "dejection",
+      "gloom", "misery", "despondency", "major depression", "clinical depression",
+      "feeling empty", "loss of interest", "anhedonia"
+    ],
+    "variations": ["depressed", "depressing"],
+    "patterns": ["feeling sad", "no motivation", "feeling empty", "don't care anymore"]
+  },
+  "wheezing": {
+    "synonyms": [
+      "whistling breath", "breathing with sound", "noisy breathing",
+      "chest whistling", "respiratory wheeze", "asthmatic breathing",
+      "labored breathing", "stridor", "crackling breath", "rattling breath",
+      "bronchial wheeze", "expiratory wheeze", "inspiratory wheeze"
+    ],
+    "variations": ["wheeze", "wheezes", "wheezed"],
+    "patterns": ["whistling when breathing", "chest making noise", "breathing sounds funny"]
+  },
+  "sneezing": {
+    "synonyms": [
+      "achoo", "sternutation", "nasal reflex", "sneeze",
+      "sneezing fit", "repeated sneezing", "allergic sneezing",
+      "frequent sneezing", "sneezing attacks", "uncontrollable sneezing"
+    ],
+    "variations": ["sneeze", "sneezes", "sneezed"],
+    "patterns": ["can't stop sneezing", "sneezing a lot", "keep sneezing"]
+  },
+  "chills": {
+    "synonyms": [
+      "shivering", "shaking", "cold shivers", "rigors", "trembling",
+      "feeling cold", "goosebumps", "teeth chattering", "body shaking",
+      "cold sensation", "chilly", "shakes", "uncontrollable shaking"
+    ],
+    "variations": ["chilly", "shivering"],
+    "patterns": ["feeling cold", "shaking", "can't get warm", "shivering uncontrollably"]
+  },
+  "sweating": {
+    "synonyms": [
+      "perspiration", "sweats", "excessive sweating", "diaphoresis",
+      "night sweats", "cold sweats", "hot flashes", "profuse sweating",
+      "clammy", "drenched in sweat", "soaked", "hyperhidrosis",
+      "dripping sweat", "sweating profusely"
+    ],
+    "variations": ["sweat", "sweats", "sweaty"],
+    "patterns": ["sweating a lot", "drenched in sweat", "profuse sweating", "night sweats"]
+  },
+  "loss of appetite": {
+    "synonyms": [
+      "no appetite", "not hungry", "anorexia", "decreased appetite",
+      "poor appetite", "reduced appetite", "food aversion", "don't want to eat",
+      "loss of hunger", "can't eat", "no desire to eat", "appetite loss",
+      "not feeling like eating", "off food"
+    ],
+    "variations": ["appetite-loss", "anorexic"],
+    "patterns": ["don't want to eat", "not hungry", "food doesn't appeal", "can't bring myself to eat"]
+  },
+  "weight loss": {
+    "synonyms": [
+      "losing weight", "unintentional weight loss", "rapid weight loss",
+      "weight decrease", "getting thinner", "wasting", "cachexia",
+      "unexplained weight loss", "sudden weight loss", "dramatic weight loss"
+    ],
+    "variations": ["weight-loss", "losing-weight"],
+    "patterns": ["losing weight", "clothes loose", "getting thinner", "weight dropping"]
+  },
+  "weight gain": {
+    "synonyms": [
+      "gaining weight", "putting on weight", "weight increase",
+      "getting heavier", "obesity", "overweight", "increased weight",
+      "rapid weight gain", "unexplained weight gain", "sudden weight gain"
+    ],
+    "variations": ["weight-gain", "gaining-weight"],
+    "patterns": ["gaining weight", "clothes tight", "getting heavier", "weight increasing"]
+  },
+  "blurred vision": {
+    "synonyms": [
+      "blurry vision", "fuzzy vision", "unclear vision", "hazy vision",
+      "vision problems", "difficulty seeing", "can't see clearly",
+      "cloudy vision", "out of focus", "double vision", "diplopia",
+      "visual disturbance", "impaired vision"
+    ],
+    "variations": ["blurry", "blur"],
+    "patterns": ["can't see clearly", "vision fuzzy", "everything blurry", "eyes not focusing"]
+  },
+  "ear pain": {
+    "synonyms": [
+      "earache", "otalgia", "ear discomfort", "ear infection pain",
+      "sharp ear pain", "throbbing ear", "painful ear", "ear hurts",
+      "inner ear pain", "outer ear pain", "otitis", "ear inflammation"
+    ],
+    "variations": ["earache", "ear-ache", "ear-pain"],
+    "patterns": ["ear hurts", "painful ear", "ear throbbing", "sharp pain in ear"]
+  },
+  "toothache": {
+    "synonyms": [
+      "tooth pain", "dental pain", "painful tooth", "tooth hurts",
+      "cavity pain", "gum pain", "jaw pain", "dental discomfort",
+      "throbbing tooth", "sensitive teeth", "tooth sensitivity",
+      "abscess pain", "root canal pain"
+    ],
+    "variations": ["tooth-ache", "tooth-pain"],
+    "patterns": ["tooth hurts", "painful tooth", "toothache", "jaw hurts"]
+  },
+  "bleeding": {
+    "synonyms": [
+      "blood", "hemorrhage", "blood loss", "bleeding out",
+      "bloody", "hematoma", "bruising", "nosebleed", "epistaxis",
+      "internal bleeding", "external bleeding", "active bleeding",
+      "blood flow", "hemorrhaging"
+    ],
+    "variations": ["bleed", "bleeds", "bled"],
+    "patterns": ["bleeding", "blood coming out", "can't stop bleeding", "losing blood"]
+  },
+  "bruising": {
+    "synonyms": [
+      "bruise", "contusion", "black and blue", "discoloration",
+      "hematoma", "ecchymosis", "purple marks", "blue marks",
+      "easy bruising", "unexplained bruises", "tender bruise"
+    ],
+    "variations": ["bruise", "bruises", "bruised"],
+    "patterns": ["black and blue", "bruise marks", "purple spots", "tender area"]
+  },
+  "numbness": {
+    "synonyms": [
+      "loss of sensation", "tingling", "pins and needles", "paresthesia",
+      "numb feeling", "no feeling", "deadness", "sensory loss",
+      "anesthesia", "hypoesthesia", "loss of touch", "can't feel"
+    ],
+    "variations": ["numb", "numbed"],
+    "patterns": ["can't feel", "no sensation", "pins and needles", "limb asleep"]
+  },
+  "tremor": {
+    "synonyms": [
+      "shaking", "trembling", "quivering", "shakes", "tremors",
+      "hand tremor", "essential tremor", "involuntary movement",
+      "twitching", "uncontrolled shaking", "palsy", "quaking"
+    ],
+    "variations": ["tremors", "trembling"],
+    "patterns": ["hands shaking", "uncontrollable shaking", "body trembling", "can't stop shaking"]
+  },
+  "confusion": {
+    "synonyms": [
+      "disorientation", "bewilderment", "mental fog", "brain fog",
+      "unclear thinking", "cognitive impairment", "delirium", "altered mental status",
+      "muddled thinking", "can't think straight", "forgetfulness",
+      "memory problems", "mental cloudiness"
+    ],
+    "variations": ["confused", "confusing"],
+    "patterns": ["can't think clearly", "feeling confused", "brain fog", "don't understand"]
+  }
+}

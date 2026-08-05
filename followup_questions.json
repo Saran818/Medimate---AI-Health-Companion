@@ -1,0 +1,137 @@
+{
+  "fever": {
+    "questions": [
+      "How many days have you had the fever?",
+      "What is your body temperature (if measured)?",
+      "Are you experiencing chills or night sweats?",
+      "Have you taken any medication for the fever?"
+    ],
+    "keywords": ["fever", "temperature", "hot", "burning", "pyrexia"]
+  },
+  "headache": {
+    "questions": [
+      "Where exactly is the headache located (front, back, sides, or all over)?",
+      "On a scale of 1-10, how severe is the pain?",
+      "Is the pain constant or does it come and go?",
+      "Does light or sound make it worse?"
+    ],
+    "keywords": ["headache", "head pain", "migraine", "head ache", "cephalalgia"]
+  },
+  "cough": {
+    "questions": [
+      "How long have you had the cough?",
+      "Is it a dry cough or are you bringing up mucus?",
+      "What color is the mucus (if any)?",
+      "Is the cough worse at any particular time of day?"
+    ],
+    "keywords": ["cough", "coughing", "hacking", "tussis"]
+  },
+  "stomach pain": {
+    "questions": [
+      "Where exactly is the pain located in your stomach?",
+      "When did the pain start?",
+      "Is the pain sharp, dull, cramping, or burning?",
+      "Have you experienced any nausea or vomiting?"
+    ],
+    "keywords": ["stomach pain", "abdominal pain", "belly pain", "stomach ache", "tummy ache"]
+  },
+  "sore throat": {
+    "questions": [
+      "How many days have you had the sore throat?",
+      "Is it difficult or painful to swallow?",
+      "Do you see any white patches or redness in your throat?",
+      "Do you have any swollen lymph nodes in your neck?"
+    ],
+    "keywords": ["sore throat", "throat pain", "painful throat", "pharyngitis"]
+  },
+  "fatigue": {
+    "questions": [
+      "How long have you been feeling this tired?",
+      "Is the fatigue constant or does it come and go?",
+      "How many hours of sleep are you getting per night?",
+      "Does rest help improve your energy levels?"
+    ],
+    "keywords": ["fatigue", "tired", "exhausted", "weakness", "weak", "lethargy"]
+  },
+  "dizziness": {
+    "questions": [
+      "When did the dizziness start?",
+      "Is the room spinning or do you feel lightheaded?",
+      "Does it happen when you stand up quickly?",
+      "Have you experienced any falls or near-falls?"
+    ],
+    "keywords": ["dizziness", "dizzy", "vertigo", "lightheaded", "giddiness"]
+  },
+  "nausea": {
+    "questions": [
+      "How long have you been feeling nauseous?",
+      "Have you vomited? If so, how many times?",
+      "What does the vomit look like (color, consistency)?",
+      "Are you able to keep down fluids?"
+    ],
+    "keywords": ["nausea", "nauseous", "vomiting", "throwing up", "sick to stomach"]
+  },
+  "chest pain": {
+    "questions": [
+      "Where exactly is the chest pain located?",
+      "Is the pain sharp, dull, burning, or crushing?",
+      "Does the pain radiate to your arm, neck, or jaw?",
+      "Does it get worse with deep breathing or physical activity?"
+    ],
+    "keywords": ["chest pain", "chest discomfort", "angina", "heart pain"]
+  },
+  "shortness of breath": {
+    "questions": [
+      "When did the breathing difficulty start?",
+      "Does it happen at rest or only with activity?",
+      "Are you wheezing or gasping for air?",
+      "Do you have any chest pain with the shortness of breath?"
+    ],
+    "keywords": ["shortness of breath", "breathing difficulty", "dyspnea", "breathless", "can't breathe"]
+  },
+  "back pain": {
+    "questions": [
+      "Where exactly is the pain in your back (upper, middle, lower)?",
+      "Did the pain start suddenly or gradually?",
+      "Does the pain shoot down your legs?",
+      "What makes the pain better or worse?"
+    ],
+    "keywords": ["back pain", "backache", "spine pain", "lumbar pain"]
+  },
+  "rash": {
+    "questions": [
+      "When did the rash first appear?",
+      "What does the rash look like (red, bumpy, blistered)?",
+      "Is it itchy or painful?",
+      "Is it spreading or staying in one area?"
+    ],
+    "keywords": ["rash", "skin rash", "hives", "eruption", "dermatitis"]
+  },
+  "diarrhea": {
+    "questions": [
+      "How long have you had diarrhea?",
+      "How many times per day are you having bowel movements?",
+      "Is there any blood in the stool?",
+      "Have you traveled recently or eaten anything unusual?"
+    ],
+    "keywords": ["diarrhea", "loose stools", "watery stool", "bowel movement"]
+  },
+  "joint pain": {
+    "questions": [
+      "Which joints are painful?",
+      "Is there any swelling or redness?",
+      "Is it worse in the morning or evening?",
+      "Does movement make it better or worse?"
+    ],
+    "keywords": ["joint pain", "arthritis", "joint ache", "arthralgia"]
+  },
+  "anxiety": {
+    "questions": [
+      "How long have you been feeling anxious?",
+      "Do you experience panic attacks?",
+      "Are there specific triggers for your anxiety?",
+      "Does it affect your daily activities or sleep?"
+    ],
+    "keywords": ["anxiety", "anxious", "worried", "panic", "nervous"]
+  }
+}
